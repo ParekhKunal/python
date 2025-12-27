@@ -45,3 +45,5 @@ print(message);
 message = "Hi, {0}! Welcome to the world of Python.".format(name.lower());
 print(message);
 
+print(dir(name))
+print(help(str))
